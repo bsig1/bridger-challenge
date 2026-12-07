@@ -1,0 +1,21 @@
+// Account numbers index a mutable array, so each transfer is constant-time.
+fn main() {
+    let n = read_int();
+    let balances = array(n, 0);
+    for account in range(0, n) { balances[account] := read_int(); }
+    let transfers = read_int();
+    ref first_rejected = -1;
+    for position in range(0, transfers) {
+        let source = read_int();
+        let destination = read_int();
+        let amount = read_int();
+        if balances[source] >= amount {
+            balances[source] := balances[source] - amount;
+            balances[destination] := balances[destination] + amount;
+        } else {
+            if deref first_rejected == -1 { first_rejected := position; }
+        }
+    }
+    for account in range(0, n) { println(balances[account]); }
+    println(deref first_rejected);
+}

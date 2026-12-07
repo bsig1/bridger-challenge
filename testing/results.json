@@ -1,0 +1,1178 @@
+[
+  {
+    "problem": "prereqs",
+    "case": "official-example",
+    "seconds": 0.0021,
+    "steps": 1305
+  },
+  {
+    "problem": "planner",
+    "case": "official-example",
+    "seconds": 0.0071,
+    "steps": 1382
+  },
+  {
+    "problem": "simplify",
+    "case": "official-example",
+    "seconds": 0.0013,
+    "steps": 251
+  },
+  {
+    "problem": "scheduler",
+    "case": "official-example",
+    "seconds": 0.0012,
+    "steps": 354
+  },
+  {
+    "problem": "ledger",
+    "case": "official-example",
+    "seconds": 0.0011,
+    "steps": 227
+  },
+  {
+    "problem": "prereqs",
+    "case": "random-0",
+    "seconds": 0.0028,
+    "steps": 1402
+  },
+  {
+    "problem": "planner",
+    "case": "random-0",
+    "seconds": 0.0013,
+    "steps": 1484
+  },
+  {
+    "problem": "ledger",
+    "case": "random-0",
+    "seconds": 0.0012,
+    "steps": 1324
+  },
+  {
+    "problem": "scheduler",
+    "case": "random-0",
+    "seconds": 0.0013,
+    "steps": 5501
+  },
+  {
+    "problem": "simplify",
+    "case": "random-0",
+    "seconds": 0.0013,
+    "steps": 987
+  },
+  {
+    "problem": "prereqs",
+    "case": "random-1",
+    "seconds": 0.0014,
+    "steps": 8051
+  },
+  {
+    "problem": "planner",
+    "case": "random-1",
+    "seconds": 0.0013,
+    "steps": 8291
+  },
+  {
+    "problem": "ledger",
+    "case": "random-1",
+    "seconds": 0.0012,
+    "steps": 2115
+  },
+  {
+    "problem": "scheduler",
+    "case": "random-1",
+    "seconds": 0.0014,
+    "steps": 12656
+  },
+  {
+    "problem": "simplify",
+    "case": "random-1",
+    "seconds": 0.0016,
+    "steps": 165
+  },
+  {
+    "problem": "prereqs",
+    "case": "random-2",
+    "seconds": 0.0015,
+    "steps": 6750
+  },
+  {
+    "problem": "planner",
+    "case": "random-2",
+    "seconds": 0.0014,
+    "steps": 6968
+  },
+  {
+    "problem": "ledger",
+    "case": "random-2",
+    "seconds": 0.0011,
+    "steps": 2556
+  },
+  {
+    "problem": "scheduler",
+    "case": "random-2",
+    "seconds": 0.0013,
+    "steps": 2293
+  },
+  {
+    "problem": "simplify",
+    "case": "random-2",
+    "seconds": 0.0017,
+    "steps": 1196
+  },
+  {
+    "problem": "prereqs",
+    "case": "random-3",
+    "seconds": 0.002,
+    "steps": 5728
+  },
+  {
+    "problem": "planner",
+    "case": "random-3",
+    "seconds": 0.0013,
+    "steps": 5914
+  },
+  {
+    "problem": "ledger",
+    "case": "random-3",
+    "seconds": 0.0011,
+    "steps": 2558
+  },
+  {
+    "problem": "scheduler",
+    "case": "random-3",
+    "seconds": 0.0017,
+    "steps": 5225
+  },
+  {
+    "problem": "simplify",
+    "case": "random-3",
+    "seconds": 0.0013,
+    "steps": 25
+  },
+  {
+    "problem": "prereqs",
+    "case": "random-4",
+    "seconds": 0.0025,
+    "steps": 3908
+  },
+  {
+    "problem": "planner",
+    "case": "random-4",
+    "seconds": 0.0017,
+    "steps": 4062
+  },
+  {
+    "problem": "ledger",
+    "case": "random-4",
+    "seconds": 0.001,
+    "steps": 1296
+  },
+  {
+    "problem": "scheduler",
+    "case": "random-4",
+    "seconds": 0.0015,
+    "steps": 5191
+  },
+  {
+    "problem": "simplify",
+    "case": "random-4",
+    "seconds": 0.0022,
+    "steps": 95
+  },
+  {
+    "problem": "prereqs",
+    "case": "random-5",
+    "seconds": 0.0015,
+    "steps": 5556
+  },
+  {
+    "problem": "planner",
+    "case": "random-5",
+    "seconds": 0.0016,
+    "steps": 5754
+  },
+  {
+    "problem": "ledger",
+    "case": "random-5",
+    "seconds": 0.0013,
+    "steps": 1104
+  },
+  {
+    "problem": "scheduler",
+    "case": "random-5",
+    "seconds": 0.0009,
+    "steps": 698
+  },
+  {
+    "problem": "simplify",
+    "case": "random-5",
+    "seconds": 0.0013,
+    "steps": 1535
+  },
+  {
+    "problem": "prereqs",
+    "case": "random-6",
+    "seconds": 0.0021,
+    "steps": 8405
+  },
+  {
+    "problem": "planner",
+    "case": "random-6",
+    "seconds": 0.0015,
+    "steps": 8655
+  },
+  {
+    "problem": "ledger",
+    "case": "random-6",
+    "seconds": 0.0013,
+    "steps": 1449
+  },
+  {
+    "problem": "scheduler",
+    "case": "random-6",
+    "seconds": 0.0013,
+    "steps": 3076
+  },
+  {
+    "problem": "simplify",
+    "case": "random-6",
+    "seconds": 0.0013,
+    "steps": 25
+  },
+  {
+    "problem": "prereqs",
+    "case": "random-7",
+    "seconds": 0.0012,
+    "steps": 1685
+  },
+  {
+    "problem": "planner",
+    "case": "random-7",
+    "seconds": 0.0015,
+    "steps": 1793
+  },
+  {
+    "problem": "ledger",
+    "case": "random-7",
+    "seconds": 0.001,
+    "steps": 2072
+  },
+  {
+    "problem": "scheduler",
+    "case": "random-7",
+    "seconds": 0.001,
+    "steps": 3685
+  },
+  {
+    "problem": "simplify",
+    "case": "random-7",
+    "seconds": 0.0015,
+    "steps": 1264
+  },
+  {
+    "problem": "prereqs",
+    "case": "random-8",
+    "seconds": 0.0012,
+    "steps": 2680
+  },
+  {
+    "problem": "planner",
+    "case": "random-8",
+    "seconds": 0.0012,
+    "steps": 2790
+  },
+  {
+    "problem": "ledger",
+    "case": "random-8",
+    "seconds": 0.0012,
+    "steps": 2676
+  },
+  {
+    "problem": "scheduler",
+    "case": "random-8",
+    "seconds": 0.0014,
+    "steps": 437
+  },
+  {
+    "problem": "simplify",
+    "case": "random-8",
+    "seconds": 0.002,
+    "steps": 1049
+  },
+  {
+    "problem": "prereqs",
+    "case": "random-9",
+    "seconds": 0.0019,
+    "steps": 11569
+  },
+  {
+    "problem": "planner",
+    "case": "random-9",
+    "seconds": 0.0015,
+    "steps": 11871
+  },
+  {
+    "problem": "ledger",
+    "case": "random-9",
+    "seconds": 0.0016,
+    "steps": 2610
+  },
+  {
+    "problem": "scheduler",
+    "case": "random-9",
+    "seconds": 0.0015,
+    "steps": 10318
+  },
+  {
+    "problem": "simplify",
+    "case": "random-9",
+    "seconds": 0.0013,
+    "steps": 25
+  },
+  {
+    "problem": "prereqs",
+    "case": "random-10",
+    "seconds": 0.0011,
+    "steps": 1131
+  },
+  {
+    "problem": "planner",
+    "case": "random-10",
+    "seconds": 0.0012,
+    "steps": 1183
+  },
+  {
+    "problem": "ledger",
+    "case": "random-10",
+    "seconds": 0.0022,
+    "steps": 2579
+  },
+  {
+    "problem": "scheduler",
+    "case": "random-10",
+    "seconds": 0.0015,
+    "steps": 3587
+  },
+  {
+    "problem": "simplify",
+    "case": "random-10",
+    "seconds": 0.0032,
+    "steps": 815
+  },
+  {
+    "problem": "prereqs",
+    "case": "random-11",
+    "seconds": 0.0016,
+    "steps": 12710
+  },
+  {
+    "problem": "planner",
+    "case": "random-11",
+    "seconds": 0.0034,
+    "steps": 13002
+  },
+  {
+    "problem": "ledger",
+    "case": "random-11",
+    "seconds": 0.0014,
+    "steps": 2824
+  },
+  {
+    "problem": "scheduler",
+    "case": "random-11",
+    "seconds": 0.0012,
+    "steps": 886
+  },
+  {
+    "problem": "simplify",
+    "case": "random-11",
+    "seconds": 0.0012,
+    "steps": 25
+  },
+  {
+    "problem": "prereqs",
+    "case": "random-12",
+    "seconds": 0.0026,
+    "steps": 15700
+  },
+  {
+    "problem": "planner",
+    "case": "random-12",
+    "seconds": 0.0029,
+    "steps": 15978
+  },
+  {
+    "problem": "ledger",
+    "case": "random-12",
+    "seconds": 0.0018,
+    "steps": 668
+  },
+  {
+    "problem": "scheduler",
+    "case": "random-12",
+    "seconds": 0.0013,
+    "steps": 977
+  },
+  {
+    "problem": "simplify",
+    "case": "random-12",
+    "seconds": 0.0015,
+    "steps": 25
+  },
+  {
+    "problem": "prereqs",
+    "case": "random-13",
+    "seconds": 0.0027,
+    "steps": 1468
+  },
+  {
+    "problem": "planner",
+    "case": "random-13",
+    "seconds": 0.0017,
+    "steps": 1538
+  },
+  {
+    "problem": "ledger",
+    "case": "random-13",
+    "seconds": 0.0011,
+    "steps": 955
+  },
+  {
+    "problem": "scheduler",
+    "case": "random-13",
+    "seconds": 0.0016,
+    "steps": 86
+  },
+  {
+    "problem": "simplify",
+    "case": "random-13",
+    "seconds": 0.0012,
+    "steps": 25
+  },
+  {
+    "problem": "prereqs",
+    "case": "random-14",
+    "seconds": 0.0035,
+    "steps": 9535
+  },
+  {
+    "problem": "planner",
+    "case": "random-14",
+    "seconds": 0.0016,
+    "steps": 9779
+  },
+  {
+    "problem": "ledger",
+    "case": "random-14",
+    "seconds": 0.0018,
+    "steps": 1405
+  },
+  {
+    "problem": "scheduler",
+    "case": "random-14",
+    "seconds": 0.0024,
+    "steps": 3077
+  },
+  {
+    "problem": "simplify",
+    "case": "random-14",
+    "seconds": 0.0025,
+    "steps": 651
+  },
+  {
+    "problem": "prereqs",
+    "case": "random-15",
+    "seconds": 0.0029,
+    "steps": 965
+  },
+  {
+    "problem": "planner",
+    "case": "random-15",
+    "seconds": 0.0013,
+    "steps": 997
+  },
+  {
+    "problem": "ledger",
+    "case": "random-15",
+    "seconds": 0.0013,
+    "steps": 1219
+  },
+  {
+    "problem": "scheduler",
+    "case": "random-15",
+    "seconds": 0.0011,
+    "steps": 2224
+  },
+  {
+    "problem": "simplify",
+    "case": "random-15",
+    "seconds": 0.0012,
+    "steps": 25
+  },
+  {
+    "problem": "prereqs",
+    "case": "random-16",
+    "seconds": 0.0013,
+    "steps": 5757
+  },
+  {
+    "problem": "planner",
+    "case": "random-16",
+    "seconds": 0.0013,
+    "steps": 5951
+  },
+  {
+    "problem": "ledger",
+    "case": "random-16",
+    "seconds": 0.0016,
+    "steps": 1643
+  },
+  {
+    "problem": "scheduler",
+    "case": "random-16",
+    "seconds": 0.0014,
+    "steps": 4653
+  },
+  {
+    "problem": "simplify",
+    "case": "random-16",
+    "seconds": 0.0019,
+    "steps": 1767
+  },
+  {
+    "problem": "prereqs",
+    "case": "random-17",
+    "seconds": 0.0012,
+    "steps": 1256
+  },
+  {
+    "problem": "planner",
+    "case": "random-17",
+    "seconds": 0.0013,
+    "steps": 1310
+  },
+  {
+    "problem": "ledger",
+    "case": "random-17",
+    "seconds": 0.0013,
+    "steps": 2655
+  },
+  {
+    "problem": "scheduler",
+    "case": "random-17",
+    "seconds": 0.0012,
+    "steps": 8283
+  },
+  {
+    "problem": "simplify",
+    "case": "random-17",
+    "seconds": 0.0015,
+    "steps": 25
+  },
+  {
+    "problem": "prereqs",
+    "case": "random-18",
+    "seconds": 0.0018,
+    "steps": 1304
+  },
+  {
+    "problem": "planner",
+    "case": "random-18",
+    "seconds": 0.0019,
+    "steps": 1366
+  },
+  {
+    "problem": "ledger",
+    "case": "random-18",
+    "seconds": 0.0012,
+    "steps": 1295
+  },
+  {
+    "problem": "scheduler",
+    "case": "random-18",
+    "seconds": 0.0009,
+    "steps": 3614
+  },
+  {
+    "problem": "simplify",
+    "case": "random-18",
+    "seconds": 0.0011,
+    "steps": 1336
+  },
+  {
+    "problem": "prereqs",
+    "case": "random-19",
+    "seconds": 0.0017,
+    "steps": 11092
+  },
+  {
+    "problem": "planner",
+    "case": "random-19",
+    "seconds": 0.0018,
+    "steps": 11370
+  },
+  {
+    "problem": "ledger",
+    "case": "random-19",
+    "seconds": 0.001,
+    "steps": 1090
+  },
+  {
+    "problem": "scheduler",
+    "case": "random-19",
+    "seconds": 0.0013,
+    "steps": 567
+  },
+  {
+    "problem": "simplify",
+    "case": "random-19",
+    "seconds": 0.0011,
+    "steps": 25
+  },
+  {
+    "problem": "prereqs",
+    "case": "random-20",
+    "seconds": 0.0016,
+    "steps": 5161
+  },
+  {
+    "problem": "planner",
+    "case": "random-20",
+    "seconds": 0.0015,
+    "steps": 5337
+  },
+  {
+    "problem": "ledger",
+    "case": "random-20",
+    "seconds": 0.001,
+    "steps": 1794
+  },
+  {
+    "problem": "scheduler",
+    "case": "random-20",
+    "seconds": 0.0014,
+    "steps": 4499
+  },
+  {
+    "problem": "simplify",
+    "case": "random-20",
+    "seconds": 0.0014,
+    "steps": 911
+  },
+  {
+    "problem": "prereqs",
+    "case": "random-21",
+    "seconds": 0.0013,
+    "steps": 3580
+  },
+  {
+    "problem": "planner",
+    "case": "random-21",
+    "seconds": 0.0014,
+    "steps": 3730
+  },
+  {
+    "problem": "ledger",
+    "case": "random-21",
+    "seconds": 0.001,
+    "steps": 1594
+  },
+  {
+    "problem": "scheduler",
+    "case": "random-21",
+    "seconds": 0.001,
+    "steps": 3766
+  },
+  {
+    "problem": "simplify",
+    "case": "random-21",
+    "seconds": 0.0018,
+    "steps": 1315
+  },
+  {
+    "problem": "prereqs",
+    "case": "random-22",
+    "seconds": 0.0015,
+    "steps": 12253
+  },
+  {
+    "problem": "planner",
+    "case": "random-22",
+    "seconds": 0.0026,
+    "steps": 12563
+  },
+  {
+    "problem": "ledger",
+    "case": "random-22",
+    "seconds": 0.001,
+    "steps": 1108
+  },
+  {
+    "problem": "scheduler",
+    "case": "random-22",
+    "seconds": 0.0025,
+    "steps": 6565
+  },
+  {
+    "problem": "simplify",
+    "case": "random-22",
+    "seconds": 0.0022,
+    "steps": 106
+  },
+  {
+    "problem": "prereqs",
+    "case": "random-23",
+    "seconds": 0.0025,
+    "steps": 7604
+  },
+  {
+    "problem": "planner",
+    "case": "random-23",
+    "seconds": 0.0016,
+    "steps": 7810
+  },
+  {
+    "problem": "ledger",
+    "case": "random-23",
+    "seconds": 0.0018,
+    "steps": 560
+  },
+  {
+    "problem": "scheduler",
+    "case": "random-23",
+    "seconds": 0.001,
+    "steps": 5016
+  },
+  {
+    "problem": "simplify",
+    "case": "random-23",
+    "seconds": 0.0016,
+    "steps": 1087
+  },
+  {
+    "problem": "prereqs",
+    "case": "random-24",
+    "seconds": 0.0018,
+    "steps": 1677
+  },
+  {
+    "problem": "planner",
+    "case": "random-24",
+    "seconds": 0.0012,
+    "steps": 1773
+  },
+  {
+    "problem": "ledger",
+    "case": "random-24",
+    "seconds": 0.0014,
+    "steps": 2384
+  },
+  {
+    "problem": "scheduler",
+    "case": "random-24",
+    "seconds": 0.0014,
+    "steps": 7348
+  },
+  {
+    "problem": "simplify",
+    "case": "random-24",
+    "seconds": 0.0016,
+    "steps": 1568
+  },
+  {
+    "problem": "prereqs",
+    "case": "random-25",
+    "seconds": 0.0017,
+    "steps": 11905
+  },
+  {
+    "problem": "planner",
+    "case": "random-25",
+    "seconds": 0.0025,
+    "steps": 12173
+  },
+  {
+    "problem": "ledger",
+    "case": "random-25",
+    "seconds": 0.0017,
+    "steps": 1076
+  },
+  {
+    "problem": "scheduler",
+    "case": "random-25",
+    "seconds": 0.0021,
+    "steps": 3401
+  },
+  {
+    "problem": "simplify",
+    "case": "random-25",
+    "seconds": 0.0013,
+    "steps": 2708
+  },
+  {
+    "problem": "prereqs",
+    "case": "random-26",
+    "seconds": 0.0024,
+    "steps": 4394
+  },
+  {
+    "problem": "planner",
+    "case": "random-26",
+    "seconds": 0.0037,
+    "steps": 4556
+  },
+  {
+    "problem": "ledger",
+    "case": "random-26",
+    "seconds": 0.0019,
+    "steps": 624
+  },
+  {
+    "problem": "scheduler",
+    "case": "random-26",
+    "seconds": 0.0013,
+    "steps": 3174
+  },
+  {
+    "problem": "simplify",
+    "case": "random-26",
+    "seconds": 0.0022,
+    "steps": 25
+  },
+  {
+    "problem": "prereqs",
+    "case": "random-27",
+    "seconds": 0.0017,
+    "steps": 9097
+  },
+  {
+    "problem": "planner",
+    "case": "random-27",
+    "seconds": 0.0028,
+    "steps": 9363
+  },
+  {
+    "problem": "ledger",
+    "case": "random-27",
+    "seconds": 0.001,
+    "steps": 2720
+  },
+  {
+    "problem": "scheduler",
+    "case": "random-27",
+    "seconds": 0.0017,
+    "steps": 4067
+  },
+  {
+    "problem": "simplify",
+    "case": "random-27",
+    "seconds": 0.0013,
+    "steps": 2006
+  },
+  {
+    "problem": "prereqs",
+    "case": "random-28",
+    "seconds": 0.0021,
+    "steps": 4133
+  },
+  {
+    "problem": "planner",
+    "case": "random-28",
+    "seconds": 0.0015,
+    "steps": 4293
+  },
+  {
+    "problem": "ledger",
+    "case": "random-28",
+    "seconds": 0.0011,
+    "steps": 3037
+  },
+  {
+    "problem": "scheduler",
+    "case": "random-28",
+    "seconds": 0.0013,
+    "steps": 4637
+  },
+  {
+    "problem": "simplify",
+    "case": "random-28",
+    "seconds": 0.0013,
+    "steps": 164
+  },
+  {
+    "problem": "prereqs",
+    "case": "random-29",
+    "seconds": 0.0013,
+    "steps": 7138
+  },
+  {
+    "problem": "planner",
+    "case": "random-29",
+    "seconds": 0.0026,
+    "steps": 7364
+  },
+  {
+    "problem": "ledger",
+    "case": "random-29",
+    "seconds": 0.0011,
+    "steps": 1824
+  },
+  {
+    "problem": "scheduler",
+    "case": "random-29",
+    "seconds": 0.0035,
+    "steps": 3635
+  },
+  {
+    "problem": "simplify",
+    "case": "random-29",
+    "seconds": 0.0012,
+    "steps": 95
+  },
+  {
+    "problem": "simplify",
+    "case": "edge",
+    "seconds": 0.0014,
+    "steps": 32
+  },
+  {
+    "problem": "simplify",
+    "case": "edge",
+    "seconds": 0.0016,
+    "steps": 25
+  },
+  {
+    "problem": "simplify",
+    "case": "edge",
+    "seconds": 0.003,
+    "steps": 25
+  },
+  {
+    "problem": "simplify",
+    "case": "edge",
+    "seconds": 0.0011,
+    "steps": 177
+  },
+  {
+    "problem": "simplify",
+    "case": "edge",
+    "seconds": 0.003,
+    "steps": 180
+  },
+  {
+    "problem": "simplify",
+    "case": "edge",
+    "seconds": 0.0021,
+    "steps": 177
+  },
+  {
+    "problem": "prereqs",
+    "case": "singleton",
+    "seconds": 0.0017,
+    "steps": 146
+  },
+  {
+    "problem": "prereqs",
+    "case": "diamond",
+    "seconds": 0.0017,
+    "steps": 1143
+  },
+  {
+    "problem": "planner",
+    "case": "singleton",
+    "seconds": 0.0019,
+    "steps": 169
+  },
+  {
+    "problem": "planner",
+    "case": "diamond",
+    "seconds": 0.0013,
+    "steps": 1210
+  },
+  {
+    "problem": "ledger",
+    "case": "no-transfers",
+    "seconds": 0.0017,
+    "steps": 81
+  },
+  {
+    "problem": "ledger",
+    "case": "all-accepted",
+    "seconds": 0.0011,
+    "steps": 155
+  },
+  {
+    "problem": "ledger",
+    "case": "all-rejected",
+    "seconds": 0.0016,
+    "steps": 134
+  },
+  {
+    "problem": "scheduler",
+    "case": "singleton",
+    "seconds": 0.0022,
+    "steps": 713
+  },
+  {
+    "problem": "prereqs",
+    "case": "bench-n=100,q=3",
+    "seconds": 0.0103,
+    "steps": 335263
+  },
+  {
+    "problem": "planner",
+    "case": "bench-n=100,q=3",
+    "seconds": 0.011,
+    "steps": 336872
+  },
+  {
+    "problem": "prereqs",
+    "case": "bench-n=200,q=3",
+    "seconds": 0.0304,
+    "steps": 1270863
+  },
+  {
+    "problem": "planner",
+    "case": "bench-n=200,q=3",
+    "seconds": 0.0324,
+    "steps": 1274072
+  },
+  {
+    "problem": "prereqs",
+    "case": "bench-n=400,q=3",
+    "seconds": 0.1108,
+    "steps": 4942063
+  },
+  {
+    "problem": "planner",
+    "case": "bench-n=400,q=3",
+    "seconds": 0.1112,
+    "steps": 4948472
+  },
+  {
+    "problem": "scheduler",
+    "case": "bench-n=500,q=1,work=20",
+    "seconds": 0.0062,
+    "steps": 251211
+  },
+  {
+    "problem": "ledger",
+    "case": "bench-n=t=500",
+    "seconds": 0.0025,
+    "steps": 28043
+  },
+  {
+    "problem": "simplify",
+    "case": "bench-nodes=499",
+    "seconds": 0.0041,
+    "steps": 17206
+  },
+  {
+    "problem": "scheduler",
+    "case": "bench-n=1000,q=1,work=20",
+    "seconds": 0.0111,
+    "steps": 502211
+  },
+  {
+    "problem": "ledger",
+    "case": "bench-n=t=1000",
+    "seconds": 0.0074,
+    "steps": 56043
+  },
+  {
+    "problem": "simplify",
+    "case": "bench-nodes=999",
+    "seconds": 0.0073,
+    "steps": 34456
+  },
+  {
+    "problem": "scheduler",
+    "case": "bench-n=2000,q=1,work=20",
+    "seconds": 0.0226,
+    "steps": 1004211
+  },
+  {
+    "problem": "ledger",
+    "case": "bench-n=t=2000",
+    "seconds": 0.0061,
+    "steps": 112043
+  },
+  {
+    "problem": "simplify",
+    "case": "bench-nodes=1999",
+    "seconds": 0.019,
+    "steps": 68956
+  },
+  {
+    "problem": "prereqs",
+    "case": "bound-n=400,q=50",
+    "seconds": 0.1548,
+    "steps": 6314322
+  },
+  {
+    "problem": "prereqs",
+    "case": "stress-n=2000,q=50",
+    "seconds": 3.4788,
+    "steps": 127573522
+  },
+  {
+    "problem": "prereqs",
+    "case": "stress-star-n=2000,q=50",
+    "seconds": 1.7719,
+    "steps": 62003590
+  },
+  {
+    "problem": "planner",
+    "case": "bound-n=400,q=50",
+    "seconds": 0.1643,
+    "steps": 6358284
+  },
+  {
+    "problem": "planner",
+    "case": "stress-n=2000,q=50",
+    "seconds": 3.5131,
+    "steps": 127793484
+  },
+  {
+    "problem": "planner",
+    "case": "stress-star-n=2000,q=50",
+    "seconds": 1.7851,
+    "steps": 62223552
+  },
+  {
+    "problem": "scheduler",
+    "case": "bound-n=3000,q=1,work=20",
+    "seconds": 0.0286,
+    "steps": 1506211
+  },
+  {
+    "problem": "ledger",
+    "case": "bound-n=500,t=3000",
+    "seconds": 0.0056,
+    "steps": 120543
+  },
+  {
+    "problem": "ledger",
+    "case": "stress-n=2000,t=3000",
+    "seconds": 0.0073,
+    "steps": 149043
+  },
+  {
+    "problem": "simplify",
+    "case": "bound-nodes=2999",
+    "seconds": 0.0199,
+    "steps": 103456
+  },
+  {
+    "problem": "simplify",
+    "case": "bound-irreducible-nodes=2999",
+    "seconds": 0.0274,
+    "steps": 119952
+  },
+  {
+    "problem": "simplify",
+    "case": "integer-wrap",
+    "seconds": 0.0027,
+    "steps": 6955
+  }
+]

@@ -1,0 +1,50 @@
+// The same graph traversal as Prerequisites, adding credits instead of counting.
+fn course_id(names: Array<String>, name: String) -> Int {
+    for i in range(0, len(names)) {
+        if names[i] == name { return i; }
+    }
+    0 // Unreachable for the problem's well-formed input.
+}
+
+fn hours_before(neighbors: Array<[Int]>, credits: Array<Int>, start: Int) -> Int {
+    let seen = array(len(neighbors), false);
+    seen[start] := true;
+    ref stack: [Int] = [start];
+    ref hours = 0;
+    while deref stack != [] {
+        match deref stack {
+            [] => (),
+            [course, ...rest] => {
+                stack := rest;
+                for prerequisite in neighbors[course] {
+                    if not seen[prerequisite] {
+                        seen[prerequisite] := true;
+                        hours := deref hours + credits[prerequisite];
+                        stack := prerequisite :: deref stack;
+                    }
+                }
+            },
+        }
+    }
+    deref hours
+}
+
+fn main() {
+    let n = read_int();
+    let names = array(n, "");
+    for i in range(0, n) { names[i] := read_line(); }
+    let credits = array(n, 0);
+    for i in range(0, n) { credits[i] := read_int(); }
+    let empty: [Int] = [];
+    let neighbors = array(n, empty);
+    let m = read_int();
+    for unused in range(0, m) {
+        let course = course_id(names, read_line());
+        let prerequisite = course_id(names, read_line());
+        neighbors[course] := prerequisite :: neighbors[course];
+    }
+    let queries = read_int();
+    for unused in range(0, queries) {
+        println(hours_before(neighbors, credits, course_id(names, read_line())));
+    }
+}

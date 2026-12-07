@@ -1,0 +1,47 @@
+// Simplify both children before simplifying their parent: one bottom-up pass.
+type Expr = Lit(Int) | X | Add(Expr, Expr) | Mul(Expr, Expr);
+
+fn read_expr() -> Expr {
+    match read_int_opt() {
+        Some(n) => Lit(n),
+        None => {
+            let token = read_line();
+            if token == "x" { X }
+            else if token == "add" { Add(read_expr(), read_expr()) }
+            else { Mul(read_expr(), read_expr()) }
+        },
+    }
+}
+
+fn simplify_expr(expression: Expr) -> Expr {
+    match expression {
+        Lit(n) => Lit(n),
+        X => X,
+        Add(left, right) => {
+            let a = simplify_expr(left);
+            let b = simplify_expr(right);
+            match (a, b) {
+                (Lit(m), Lit(n)) => Lit(m + n),
+                (Lit(0), other) => other,
+                (other, Lit(0)) => other,
+                (other_left, other_right) => Add(other_left, other_right),
+            }
+        },
+        Mul(left, right) => {
+            let a = simplify_expr(left);
+            let b = simplify_expr(right);
+            match (a, b) {
+                (Lit(m), Lit(n)) => Lit(m * n),
+                (Lit(0), other) => Lit(0),
+                (other, Lit(0)) => Lit(0),
+                (Lit(1), other) => other,
+                (other, Lit(1)) => other,
+                (other_left, other_right) => Mul(other_left, other_right),
+            }
+        },
+    }
+}
+
+fn main() {
+    println(simplify_expr(read_expr()));
+}

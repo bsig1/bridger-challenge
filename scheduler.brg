@@ -1,0 +1,20 @@
+// One sweep is one round of round robin. Skip jobs that already finished.
+fn main() {
+    let quantum = read_int();
+    let n = read_int();
+    let jobs = range(0, n);
+    let remaining = array(n, 0);
+    for job in jobs { remaining[job] := read_int(); }
+    ref unfinished = n;
+    while deref unfinished > 0 {
+        for job in jobs {
+            if remaining[job] > 0 {
+                remaining[job] := remaining[job] - quantum;
+                if remaining[job] <= 0 {
+                    println(job);
+                    unfinished := deref unfinished - 1;
+                }
+            }
+        }
+    }
+}

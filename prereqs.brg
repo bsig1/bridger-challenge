@@ -1,0 +1,49 @@
+// Store each course's direct prerequisites in an adjacency list.
+// For every query, use a stack and a visited array to count distinct prerequisites.
+fn course_id(names: Array<String>, name: String) -> Int {
+    for i in range(0, len(names)) {
+        if names[i] == name { return i; }
+    }
+    0 // Unreachable for the problem's well-formed input.
+}
+
+fn count_before(neighbors: Array<[Int]>, start: Int) -> Int {
+    let seen = array(len(neighbors), false);
+    seen[start] := true;
+    ref stack: [Int] = [start];
+    ref count = 0;
+    while deref stack != [] {
+        match deref stack {
+            [] => (),
+            [course, ...rest] => {
+                stack := rest;
+                for prerequisite in neighbors[course] {
+                    if not seen[prerequisite] {
+                        seen[prerequisite] := true;
+                        count := deref count + 1;
+                        stack := prerequisite :: deref stack;
+                    }
+                }
+            },
+        }
+    }
+    deref count
+}
+
+fn main() {
+    let n = read_int();
+    let names = array(n, "");
+    for i in range(0, n) { names[i] := read_line(); }
+    let empty: [Int] = [];
+    let neighbors = array(n, empty);
+    let m = read_int();
+    for unused in range(0, m) {
+        let course = course_id(names, read_line());
+        let prerequisite = course_id(names, read_line());
+        neighbors[course] := prerequisite :: neighbors[course];
+    }
+    let queries = read_int();
+    for unused in range(0, queries) {
+        println(count_before(neighbors, course_id(names, read_line())));
+    }
+}

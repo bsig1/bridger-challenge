@@ -1,6 +1,7 @@
 // Store each course's direct prerequisites in an adjacency list.
 // For every query, use a stack and a visited array to count distinct prerequisites.
 fn course_id(names: Array<String>, name: String) -> Int {
+    // Lookup course name in a names table and return index
     for i in range(0, len(names)) {
         if names[i] == name { return i; }
     }
@@ -8,17 +9,23 @@ fn course_id(names: Array<String>, name: String) -> Int {
 }
 
 fn count_before(neighbors: Array<[Int]>, start: Int) -> Int {
+    // start is class being queried
+    // neighbors is a 2D array of all prereqs for the course ID at each index
+    
     let seen = array(len(neighbors), false);
     seen[start] := true;
     ref stack: [Int] = [start];
     ref count = 0;
-    while deref stack != [] {
+
+    while deref stack != [] { // DFS, while stack not empty
         match deref stack {
-            [] => (),
+            [] => (), // Empty, return unit type, i.e. do nothing
             [course, ...rest] => {
-                stack := rest;
+                stack := rest; // Pop course off the front of the stack
                 for prerequisite in neighbors[course] {
                     if not seen[prerequisite] {
+                        // If prereq hasnt been counted, add it to the count, and add it to the front of the stack
+                        // to recursively search it's prereqs
                         seen[prerequisite] := true;
                         count := deref count + 1;
                         stack := prerequisite :: deref stack;
@@ -31,19 +38,22 @@ fn count_before(neighbors: Array<[Int]>, start: Int) -> Int {
 }
 
 fn main() {
-    let n = read_int();
-    let names = array(n, "");
+    let n = read_int(); // Number of Courses
+    let names = array(n, ""); // Course Names, index := ID
     for i in range(0, n) { names[i] := read_line(); }
     let empty: [Int] = [];
-    let neighbors = array(n, empty);
-    let m = read_int();
+    let neighbors = array(n, empty); // Prereqs for each course, index := ID
+    let m = read_int(); // Number of Prereq Relationships
     for unused in range(0, m) {
         let course = course_id(names, read_line());
         let prerequisite = course_id(names, read_line());
+
+        //Prepend this course as a prereq to the courses prereq list
         neighbors[course] := prerequisite :: neighbors[course];
     }
-    let queries = read_int();
+    let queries = read_int(); // Number of Queries
     for unused in range(0, queries) {
+        // Expected output is line separated prereq counts per query
         println(count_before(neighbors, course_id(names, read_line())));
     }
 }

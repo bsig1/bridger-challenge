@@ -26,35 +26,35 @@ TODO: Fill out each of the following sections,
 understand what it says, be ready to present it 
 **
 
-# Problem 1
+# prereqs.brg
 ## Solution
 
 ## Alternative
 
 ## Comparison
 
-# Problem 2
+# simplify.brg
 ## Solution
 
 ## Alternative
 
 ## Comparison
 
-# Problem 3
+# scheduler.brg
 ## Solution
 
 ## Alternative
 
 ## Comparison
 
-# Problem 4
+# ledger.brg
 ## Solution
 
 ## Alternative
 
 ## Comparison
 
-# Problem 5
+# planner.brg
 ## Solution
 
 ## Alternative
